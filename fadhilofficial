@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FadhilShop - Top Up Game</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0f172a;
+color:white;
+}
+
+header{
+background:#020617;
+padding:20px;
+text-align:center;
+}
+
+header h1{
+margin:0;
+color:#38bdf8;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+}
+
+.container{
+padding:20px;
+}
+
+.games{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:20px;
+}
+
+.game{
+background:#1e293b;
+padding:15px;
+border-radius:10px;
+text-align:center;
+cursor:pointer;
+font-weight:bold;
+}
+
+.game:hover{
+background:#334155;
+}
+
+.game img{
+width:80px;
+margin-bottom:10px;
+}
+
+.form-box{
+margin-top:30px;
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+max-width:400px;
+}
+
+input,select,button{
+width:100%;
+padding:10px;
+margin-top:10px;
+border:none;
+border-radius:5px;
+}
+
+button{
+background:#38bdf8;
+color:black;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#0ea5e9;
+}
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:40px;
+background:#020617;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>FadhilShop</h1>
+
+<p>Top Up Game Murah & Cepat</p>
+
+<nav>
+<a href="#">Home</a>
+<a href="#topup">Top Up</a>
+<a href="#kontak">Kontak</a>
+</nav>
